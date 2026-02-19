@@ -119,4 +119,3 @@ struct ContentView: View {
 #Preview {
     ContentView()
 }
-// 16:51 math tutor mid term wsoltion
